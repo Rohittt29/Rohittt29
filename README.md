@@ -1,74 +1,41 @@
-# Hi, I'm Rohit Kumbhar 👋
+[![Rohit Kumbhar, software developer working on backend systems, applied AI and product analytics](./assets/profile.svg)](https://rohitkumbhardev.vercel.app/)
 
-🤖 AI/ML Engineer | Generative AI · Agentic Pipelines · LLM APIs · RAG · Python
-📍 Pune, India | Open to Remote Roles
+**[Portfolio ↗](https://rohitkumbhardev.vercel.app/)** &nbsp; · &nbsp; [Résumé](https://rohitkumbhardev.vercel.app/resume.pdf) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/rohit-kumbhar-1024b0250/) &nbsp; · &nbsp; [Email](mailto:rohitkumbhar1229@gmail.com)
 
----
+I’m Rohit, a software developer based in Pune, India. I build APIs with Java and Python and web apps with React and TypeScript.
 
-## 🚀 What I Build
+At **Prop Pie**, I wrote validation and deduplication checks for real estate data and worked on dashboards and AWS Lambda APIs. At **TechTrapture**, I led a team building **LaunchForge**, which turns a business brief into website copy and launch materials.
 
-I don't just study AI — I ship it. Here are my production-grade projects:
+## FunnelFix · Conversion analytics
 
-### 🧠 [MeetMind — Agentic AI Meeting Assistant](https://github.com/Rohittt29/MeetMind)
+In the sample funnel, **5,000 visitors** leave before signup, while **80% of trial users** never pay. I built FunnelFix to show both kinds of drop-off and estimate what improving one step could be worth.
 
-A 3-agent agentic AI pipeline built with Python + Google Gemini API.
-Agent 1 extracts action items → Agent 2 drafts stakeholder emails → Agent 3 scores meeting quality.
-Zero manual effort. End-to-end LLM orchestration.
+Select **Free trials → Paid users** and raise conversion from 20% to 30%. With 1,000 trials and a ₹500 monthly plan, that projects **100 extra customers and ₹50,000 in additional monthly revenue**. The actual counts stay visible for comparison.
 
-🔗 **Live demo:** [meet-mind.streamlit.app](https://meet-mind.streamlit.app/)
+[Open the dashboard ↗](https://rohittt29.github.io/FunnelFix/) &nbsp; · &nbsp; [Read the code](https://github.com/Rohittt29/FunnelFix) &nbsp; · &nbsp; React, TypeScript, Canvas
 
-### 🔍 [Customer Failure Detector](https://github.com/Rohittt29/Customer-Failure-Detector)
+## More projects
 
-Enterprise AI platform that analyzes customer support transcripts using structured LLM pipelines.
-Detects failure points, root causes, emotional signals, and ideal agent responses.
-Built with Python · Streamlit · Google Gemini API · JSON extraction pipelines.
+| Project | What to explore |
+| --- | --- |
+| **[Stockora](https://github.com/Rohittt29/Stockora)** | [Trace an order](https://github.com/Rohittt29/Stockora#testing-the-apis) across three Spring Boot services, from a product lookup to a stock deduction in MySQL. |
+| **[MeetMind](https://github.com/Rohittt29/MeetMind)** | [Try the sample recap](https://meet-mind.streamlit.app/) to see how a transcript becomes action items, open questions and editable follow-up emails. |
+| **[Customer Failure Detector](https://github.com/Rohittt29/Customer-Failure-Detector)** | [Review a support conversation](https://customer-failure-detector.streamlit.app/), check Gemini’s findings against exact quotes and record corrections. |
+| **[Resume Analysis System](https://github.com/Rohittt29/Resume-Analysis-System)** | See how a FastAPI backend extracts skills from PDF and DOCX résumés with spaCy and presents the results in React. |
 
-🔗 **Live demo:** [customer-failure-detector.streamlit.app](https://customer-failure-detector.streamlit.app/)
+<details>
+<summary><strong>More about my work and training</strong></summary>
 
-### 📄 [AI Resume Analyzer & Job Recommender](https://github.com/Rohittt29/Resume-Analysis-System)
+- **Backend and cloud** — Java, Spring Boot, Python, FastAPI, MySQL, Docker, AWS Lambda, Google Cloud
+- **AI and interfaces** — Gemini API, Streamlit, React, Next.js, TypeScript
+- **Practice** — [Data structures and algorithms in Java](https://github.com/Rohittt29/DSA-JAVA)
 
-NLP-driven resume analysis platform that evaluates ATS compatibility, detects skills, and matches
-resumes to job descriptions via similarity scoring and classification models.
-Built with Python · Scikit-learn · FastAPI · React.
+### Certifications and programs
 
----
+- Microsoft Certified Azure Fundamentals (AZ-900)
+- Google Cloud Introduction to Generative AI
+- Anthropic Claude Code in Action
+- Deloitte Australia Data Analytics Job Simulation
+- McKinsey & Company Forward Program
 
-## 🛠️ Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=flat&logo=google&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
----
-
-## 💼 Currently
-
-AI Intern (Cloud Engineering) at TechTrapture Private Limited — building production AI/ML pipelines
-on Google Cloud Platform (Vertex AI, Cloud Run, BigQuery, Firebase).
-
----
-
-## 🧩 DSA Grind
-
-Prepping for SDE interviews — working through the [Striver A2Z Sheet](https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z) daily, solving in Java.
----
-
-## 📜 Certifications
-
-- 🏆 Microsoft Certified: Azure Fundamentals (AZ-900)
-- 🤖 Anthropic: Claude Code in Action
-- ☁️ Google Cloud: Introduction to Generative AI
-- 📊 Deloitte Australia — Data Analytics Job Simulation
-- 📈 McKinsey & Company Forward Program
-
----
-
-## 📬 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohit-kumbhar-1024b0250/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:rohitkumbhar1229@gmail.com)
+</details>
