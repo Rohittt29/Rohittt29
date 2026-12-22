@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="254" viewBox="0 0 1120 254" role="img" aria-labelledby="name about">
+  <title id="name">Rohit Kumbhar · Software Developer</title>
+  <desc id="about">Backend systems, applied AI and product analytics. Three circuit boards with a code symbol, matching the portfolio.</desc>
+  <defs>
+    <radialGradient id="light" cx=".79" cy=".54" r=".55">
+      <stop stop-color="#0b4279"/><stop offset=".54" stop-color="#071932"/><stop offset="1" stop-color="#050b15"/>
+    </radialGradient>
+    <linearGradient id="face" x1=".15" y1="0" x2=".88" y2="1">
+      <stop stop-color="#83edff"/><stop offset=".22" stop-color="#1686e8"/>
+      <stop offset=".52" stop-color="#042759"/><stop offset=".8" stop-color="#1156ba"/><stop offset="1" stop-color="#81e0ff"/>
+    </linearGradient>
+    <linearGradient id="side">
+      <stop stop-color="#9bebff"/><stop offset=".04" stop-color="#0d5bbe"/><stop offset=".28" stop-color="#041633"/>
+      <stop offset=".48" stop-color="#0c5cbe"/><stop offset=".5" stop-color="#a4eeff"/><stop offset=".54" stop-color="#1356b8"/>
+      <stop offset=".73" stop-color="#05142c"/><stop offset=".95" stop-color="#083579"/><stop offset="1" stop-color="#74d8ff"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r=".9" fill="#78c9ff" opacity=".4"/>
+    </pattern>
+    <pattern id="mesh" width="12" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 0L12 6M0 6L12 0" stroke="#9edfff" stroke-width=".4" opacity=".52"/>
+    </pattern>
+    <clipPath id="bounds"><rect x="1" y="1" width="1118" height="252" rx="18"/></clipPath>
+    <filter id="bloom" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <path id="plate" d="M-94 -6L-10 -46Q0 -51 10 -46L94 -6Q106 0 94 6L10 46Q0 51 -10 46L-94 6Q-106 0 -94 -6Z"/>
+    <path id="lip" d="M-100 0Q-100 3 -94 6L-10 46Q0 51 10 46L94 6Q100 3 100 0"/>
+    <g id="board" stroke-linejoin="round">
+      <use xlink:href="#plate" y="17" fill="#1e91ff" filter="url(#bloom)"/>
+      <path d="M-100 0V16Q-100 19 -94 22L-10 62Q0 67 10 62L94 22Q100 19 100 16V0Z" fill="url(#side)" stroke="#3eafff"/>
+      <use xlink:href="#plate" fill="url(#face)" stroke="#98eaff" stroke-width="1.6"/>
+      <use xlink:href="#plate" fill="url(#mesh)" opacity=".72"/>
+      <use xlink:href="#plate" transform="scale(.93)" stroke="#aaddff" opacity=".64" fill="none"/>
+      <use xlink:href="#lip" fill="none" stroke="#d3f8ff" stroke-width="1.6"/>
+      <use xlink:href="#lip" y="14" fill="none" stroke="#71d2ff" opacity=".66"/>
+      <path d="M-86 18l5 2.4m4 2l5 2.4m4 2l5 2.4" stroke="#caffff" stroke-width="3"/>
+      <path d="M34 41l42 -20" stroke="#021326" stroke-width="6"/>
+      <path d="M34 41l42 -20" stroke="#5ee3ff" stroke-width="3.6" stroke-dasharray="2 2"/>
+    </g>
+    <g id="traces" fill="none" stroke="#258bdc" stroke-width="1.2">
+      <path d="M14 79l70 34v25l145 68M32 76l68 33h70l104 50M56 68l60 28h62l51 24M74 54l59 28h39l99 -48M75 41l74 34 101 -50M90 25l55 26 113 -55M52 -27l80 -38h58l92 -44"/>
+      <g stroke="#88dcff" fill="#0c2854">
+        <circle cx="170" cy="109" r="3"/><circle cx="133" cy="82" r="3"/>
+        <circle cx="145" cy="51" r="3"/><circle cx="132" cy="-65" r="3"/>
+      </g>
+    </g>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1120" height="254" fill="url(#light)"/>
+    <rect x="612" width="508" height="254" fill="url(#dots)"/>
+    <g transform="translate(872 116)">
+      <use xlink:href="#traces" opacity=".62"/><use xlink:href="#traces" transform="scale(-1 1)" opacity=".62"/>
+      <use xlink:href="#board" y="53"/><use xlink:href="#board"/><use xlink:href="#board" y="-53"/>
+      <path d="M-22 -67L-43 -53L-22 -39 M22 -67L43 -53L22 -39 M9 -76L-9 -30" stroke="#00265d" stroke-width="9" transform="translate(0 4)" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M-22 -67L-43 -53L-22 -39 M22 -67L43 -53L22 -39 M9 -76L-9 -30" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <path d="M54 54H91" stroke="#73d6ff" stroke-width="3"/>
+      <text x="106" y="61" fill="#83dfff" font-weight="bold" font-size="18" letter-spacing="3">SOFTWARE DEVELOPER</text>
+      <text x="49" y="146" fill="#f5f9ff" font-size="78" font-weight="bold" letter-spacing="-4">Rohit Kumbhar<tspan fill="#7ad7ff">.</tspan></text>
+      <text x="53" y="201" fill="#c2d4e9" font-size="23">Backend systems  ·  Applied AI  ·  Product analytics</text>
+    </g>
+  </g>
+</svg>
